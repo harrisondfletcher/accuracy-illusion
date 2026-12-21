@@ -1,9 +1,11 @@
 # The Accuracy Illusion: Measuring What Accuracy Cannot in Communicative Behavior
 
 **Harrison D. Fletcher**
-Revision 4.1 for *Behavior Research Methods*, September 2026.
+Revision 5.2 for *Behavior Research Methods*, December 2026.
 
-> DOI of this versioned release: https://doi.org/10.5281/zenodo.22681002
+The [v5.2 replication package](release_v5_2/) includes the pooled BCI comparison in Table S8e and grouped cross-validation and paired bootstrap analyses in Table S9. Download the full repository and follow the [verification instructions](release_v5_2/README.md).
+
+> Archived v4.1 DOI: https://doi.org/10.5281/zenodo.22681002
 
 ---
 
@@ -13,7 +15,8 @@ Revision 4.1 for *Behavior Research Methods*, September 2026.
 |---|---|---|
 | Original submission (Supplementary Code S1) | March 2026 | Superseded. Its BCI results were **withdrawn** during revision; the original tree is preserved in this repository's git history (commit `73ce0bc`). |
 | Revision 4 | September 2026 | Executed replacement BCI analysis (9 subjects, 2 decoders, frozen pre-evaluation design) plus rebuilt simulation/power program. Code in `code_revision4/`. |
-| **Revision 4.1 (this release)** | September 2026 | Reporting/proof corrections on top of the frozen Revision-4 results. Package in `release_v4_1/`. **This is the release cited by the manuscript's Open Practices Statement.** |
+| Revision 4.1 | September 2026 | Reporting/proof corrections on top of the frozen Revision-4 results. Package in `release_v4_1/`. |
+| **Revision 5.2** | December 2026 | Reproduction scripts, sensitivity analyses and verification records in `release_v5_2/`. |
 
 The withdrawn original figures (including the former "compression" figure) and the
 original engine remain available only in git history for provenance; they are not

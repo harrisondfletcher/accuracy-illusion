@@ -1,0 +1,5 @@
+decoder,statistic,n_trials,0.40,0.50,0.60,0.70,0.80,0.90
+primary,pooled qualifying classes out of 4,2368,4,4,3,0,0,0
+primary,subjects with any qualifying class out of 9,2368,9,8,7,5,4,0
+fbcsp,pooled qualifying classes out of 4,2368,4,4,4,2,0,0
+fbcsp,subjects with any qualifying class out of 9,2368,9,9,7,7,5,3
