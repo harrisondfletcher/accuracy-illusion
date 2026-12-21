@@ -3,6 +3,10 @@
 **Harrison D. Fletcher**
 Revision 5.2 for *Behavior Research Methods*, December 2026.
 
+[Supplementary Tables S0 to S9](release_v5_2/documents/Supplementary_Tables_S0_S9_v5.2.docx) | [Clean manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_CLEAN.docx) | [Marked manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_MARKED.docx)
+
+The public manuscript copies omit personal contact details. These documents accompany the v5.2 code release and are available on the main branch.
+
 The [v5.2 replication package](release_v5_2/) includes the pooled BCI comparison in Table S8e and grouped cross-validation and paired bootstrap analyses in Table S9. Download the full repository and follow the [verification instructions](release_v5_2/README.md).
 
 > Archived v4.1 DOI: https://doi.org/10.5281/zenodo.22681002
