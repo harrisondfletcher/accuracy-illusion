@@ -5,7 +5,7 @@ Revision 5.2 for *Behavior Research Methods*, December 2026.
 
 [Supplementary Tables S0 to S9](release_v5_2/documents/Supplementary_Tables_S0_S9_v5.2.docx) | [Clean manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_CLEAN.docx) | [Marked manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_MARKED.docx)
 
-The public manuscript copies omit personal contact details. These documents accompany the v5.2 code release and are available on the main branch.
+The [current manuscripts and supplementary tables](release_v5_2/documents/) are on the main branch. The manuscripts include the December 22 citation and data availability corrections. Public copies omit personal contact details. The [v5.2 tag](https://github.com/harrisondfletcher/accuracy-illusion/tree/v5.2) preserves the original replication package.
 
 The [v5.2 replication package](release_v5_2/) includes the pooled BCI comparison in Table S8e and grouped cross-validation and paired bootstrap analyses in Table S9. Download the full repository and follow the [verification instructions](release_v5_2/README.md).
 
@@ -29,6 +29,9 @@ part of the current release and must not be cited as current results.
 ## Layout
 
 ```
+release_v5_2/    Version 5.2 code, predictions, results and verification scripts.
+                 The documents/ folder on main contains the updated manuscripts
+                 and supplementary tables.
 release_v4_1/    The Version 4.1 package: revised manuscript, supplement, response
                  letter (MD + DOCX), figures, reporting scripts, evidence
                  (recovered uncertainty summaries, BCI table exports,
@@ -60,7 +63,7 @@ This does not refit either BCI decoder; the executed results are frozen.
 See `code_revision4/` (pinned environment in `requirements-bci.txt`; moabb 1.7.1,
 mne 1.12.1, scikit-learn 1.8.0, numpy 2.3.5, scipy 1.17.0, Python 3.12).
 Raw EEG is not redistributed here; the 18 official MAT files are available from
-https://bnci-horizon-2020.eu/database/data-sets/001-2014/ and are validated by
+[BNCI Horizon 2020](https://bnci-horizon-2020.eu/database/data-sets) under “Four class motor imagery (001-2014)” and are validated by
 full parse + schema audit (`code_revision4/tools/acquire_bnci_mat.py`). The
 evaluate phase verifies the archived pre-evaluation design fingerprint before
 running.
