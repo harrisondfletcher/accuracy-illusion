@@ -1,10 +1,10 @@
-# Replication package · v5.2.3
+# Replication package · v5.2.4
 
-Archive for v5.2.3: https://doi.org/10.5281/zenodo.25577369
+Archive for v5.2.4: https://doi.org/10.5281/zenodo.25582689
 
 The bundled historical ZIPs omit obsolete manuscripts, reviewer correspondence, revision audits, superseded tables and a duplicate distribution ZIP. The original v4.1 deposit remains available at https://doi.org/10.5281/zenodo.22681002. The scientific files retained in the ZIPs are byte-for-byte unchanged.
 
-Version 5.2.3 corrects default uncertainty power to .414. The two-sided Fisher calculation now holds both margins fixed. The abstract reports the accuracy–information rate association for both decoders.
+Version 5.2.4 revises the abstract, introduction and discussion, adds a question column to Table 1 and clarifies the matched-base and S5/S6 comparisons. Scientific code, archived data and underlying analyses are unchanged. Public copies omit personal contact details. Blue text in the marked manuscript identifies additions and replacements since the original March 2026 submission.
 
 [Clean manuscript](documents/Accuracy_Illusion_R1_CLEAN.docx) · [Marked manuscript](documents/Accuracy_Illusion_R1_MARKED.docx) · [Supplement S3](documents/Supplement_S3_Tables_S1-S10_Figure_S1.docx)
 
@@ -12,7 +12,7 @@ The manuscript uses Tables 1–12 and Figures 1–5. Supplement S3 contains Tabl
 
 ## Verify the release
 
-Download the full repository at tag `v5.2.3` and enter `release_v5_2/`. The verifier reads the two scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the release checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
+Download the full repository at tag `v5.2.4` and enter `release_v5_2/`. The verifier reads the two scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the release checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
 
 ```sh
 python3 verify.py --hashes-only
