@@ -55,7 +55,15 @@ for n in range(1,N):
     k=np.arange(n+1)[:,None]
     l=np.arange(N-n+1)
     h=hypergeom.pmf(k,N,k+l,n)
-    pv=sum(np.where(row<=h*(1+1e-12),row,0.) for row in h)
+    # Condition on both margins. Each anti-diagonal has fixed total t.
+    pv=np.empty_like(h)
+    for t in range(N+1):
+        i=np.arange(max(0,t-N+n),min(n,t)+1)
+        q=h[i,t-i]
+        assert abs(q.sum()-1)<1e-12
+        pv[i,t-i]=(q[None,:]*(q[None,:]<=q[:,None]*(1+1e-12))).sum(axis=1)
+    assert np.all((pv>=0)&(pv<=1+1e-12))
+    pv=np.minimum(pv,1.)
     power+=weight*np.sum((pv<.05)*binom.pmf(k,n,a)*binom.pmf(l,N-n,b))
 print('Error fraction, conditional abstention rates, U, two-sided Fisher power',pe,a,b,a-b,power)
-assert abs(power-.408)<.0005
+assert abs(power-.414)<.0005
