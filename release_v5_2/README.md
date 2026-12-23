@@ -1,5 +1,29 @@
 # The Accuracy Illusion | Reproduction materials, version 5.2
 
+## R1 numbering guide
+
+The renumbered R1 manuscript and reviewer response use the left column. The December 22 manuscript copies, v5.2 replication files and instructions below use the right column. Panel letters stay the same in the supplement.
+
+| R1 | Archived v5.2 | Content |
+|---|---|---|
+| Table 1 | Table 0 | Design requirements |
+| Table 2 | Table 1a | Correlations |
+| Table 3 | Previously unnumbered | Agent beta confusion matrix |
+| Table 4 | Table 1 | Agent profiles |
+| Tables 5–9 | Tables 2a–2e | Power, in order |
+| Tables 10–11 | Tables 3a–3b | Primary BCI results and threshold sensitivity |
+| Table 12 | Table 4 | Comparison of approaches |
+| Tables S1–S7 | Tables S0–S6 | Agent specifications through correlations, in order |
+| Table S8 | Table S7 | Power and intervals |
+| Table S9 | Table S8 | BCI results. S9e uses `S8e_pooled.csv` |
+| Table S10 | Table S9 | Coupling analysis from `s9_grouped.py` and `S9.csv` |
+| Figure S1 | Figure S8 | FBCSP-style matrices |
+| Figures 1–5 | Figures 1–5 | Main figures |
+
+Supplement S3 contains Tables S1–S10 and Figure S1. Code S1, Data S2, Protocol S4 and participant IDs retain their original labels. For the archived tag, see the [numbering guide on main](https://github.com/harrisondfletcher/accuracy-illusion#r1-numbering-guide).
+
+## Archived v5.2 materials
+
 This package accompanies BR-Org-26-240. The main BCI estimates come from the completed September 2026 run. Version 5.2 adds a descriptive pooling check to Table S8e and updates the sensitivity analysis in Table S9. The archived Version 4.1 DOI is https://doi.org/10.5281/zenodo.22681002. That DOI identifies the earlier release only.
 
 ## Verify the release
