@@ -1,4 +1,4 @@
-# Replication package · v5.2.1
+# Replication package · v5.2.2
 
 [Clean manuscript](documents/Accuracy_Illusion_R1_CLEAN.docx) · [Marked manuscript](documents/Accuracy_Illusion_R1_MARKED.docx) · [Supplement S3](documents/Supplement_S3_Tables_S1-S10_Figure_S1.docx)
 
@@ -6,7 +6,7 @@ The manuscript uses Tables 1–12 and Figures 1–5. Supplement S3 contains Tabl
 
 ## Verify the release
 
-Download the full repository at tag `v5.2.1` and enter `release_v5_2/`. The verifier reads the two original scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the v5.2 checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
+Download the full repository at tag `v5.2.2` and enter `release_v5_2/`. The verifier reads the two original scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the release checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
 
 ```sh
 python3 verify.py --hashes-only
@@ -14,6 +14,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements-simulation.txt
 python verify.py --full
+python check_interpretation.py
 ```
 
 The full check replays the 2,000 core simulation runs, verifies the BCI results from their frozen records, recalculates pooled vocabulary, regenerates the 8,000 simulated agents from seeds, then refits the Table S10 models for all bootstrap samples. It uses a temporary directory and leaves the released results intact. For a shorter check, run `python verify.py` to skip agent generation and bootstrap refitting. The raw EEG and an internet connection are unnecessary after the environment has been installed. Small numerical differences across platforms are possible.
