@@ -135,13 +135,13 @@
     },
     {
       "path": "manuscript/The_Accuracy_Illusion_v4.docx",
-      "bytes": 40140,
-      "sha256": "67a1dffd6d7e3beef10a7b4f49bea394c5f0cc50797fb2b064312f379c933c45"
+      "bytes": 39809,
+      "sha256": "a527343e2930f88f1412a55b8754ad468c1c019ecb6bde8e94ff43f3efe43443"
     },
     {
       "path": "manuscript/The_Accuracy_Illusion_v4.md",
-      "bytes": 64878,
-      "sha256": "e39b886b74e9a61afff69bec502167e898debd9e8edce26b1c13bda541f393b7"
+      "bytes": 65413,
+      "sha256": "86bcf4bde72072338e866f255b30a8d4acab66e1c3619b7f7f5d5e17ad4c26db"
     },
     {
       "path": "metrics_u.py",

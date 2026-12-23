@@ -16,7 +16,7 @@ def section(start,end,new,label):
  a=m.index(start);b=m.index(end,a)
  m=m[:a]+new.strip()+'\n\n'+m[b:];changes.append(label)
 # Title, status, and concise abstract.
-m=m.replace("**Harrison D. Fletcher**\nIndependent Researcher, Santa Rosa, California\nCorresponding author: harrisondfletcher@gmail.com", "**Harrison D. Fletcher**\n\nIndependent Researcher, Santa Rosa, California\n\nCorresponding author: harrisondfletcher@gmail.com")
+m=m.replace("**Harrison D. Fletcher**\nIndependent Researcher, Santa Rosa, California\nCorresponding author: Harrison D. Fletcher", "**Harrison D. Fletcher**\n\nIndependent Researcher, Santa Rosa, California\n\nCorresponding author: Harrison D. Fletcher")
 replace('Version 4, September 2026.','Version 4.1, September 2026.', 'Version identifier changed to 4.1; empirical analyses retained.')
 section('**Data and code availability.**','## Abstract', '''**Data and code availability.** Simulation code, the executed BCI code and prediction records, and revision-specific reporting scripts are supplied in the accompanying reproducibility releases. The project repository is https://github.com/harrisondfletcher/accuracy-illusion. The Open Practices Statement identifies the distinction between the project repository and the versioned materials accompanying this revision.
 ''','Replaced the execution-status box with a concise availability statement; kept withdrawn-analysis history in the response letter.')
@@ -212,8 +212,8 @@ s+='The executed BCI configuration uses 10,000 run-by-class stratified bootstrap
 s+='Software versions recorded by the executed analysis: '+ '; '.join(f'{k}: {v}' for k,v in sv.items())+'.\n\n'
 s+='The reporting revision does not refit CSP, LDA, or feature selection and does not replace any saved prediction, confidence interval, or permutation result. `evidence/BCI_EXTENDED_TABLES.csv` contains the expanded tabulations; `evidence/BCI_REPORTING_CHECKS.json` records the point-metric reconstruction. The executed-code archive remains the source for the full preprocessing environment and model-fitting workflow.\n'
 # FINAL SUBMISSION 4.1 clerical journal-compliance edits (title page, DOI slot, split consent).
-m=m.replace("Corresponding author: harrisondfletcher@gmail.com",
- "Correspondence: Harrison D. Fletcher, 2233 Gainsborough Ave, Santa Rosa, CA, USA. Telephone: +1 (972) 567-4006. Email: harrisondfletcher@gmail.com")
+m=m.replace("Corresponding author: Harrison D. Fletcher",
+ "Correspondence: Harrison D. Fletcher")
 m=m.replace("and revision-specific reporting scripts are supplied in the accompanying reproducibility releases. The project repository is https://github.com/harrisondfletcher/accuracy-illusion. The Open Practices Statement identifies the distinction between the project repository and the versioned materials accompanying this revision.",
  "and revision-specific reporting scripts are supplied in the accompanying reproducibility releases. The exact Version 4.1 package is archived at https://doi.org/10.5281/zenodo.22681002. The project repository is https://github.com/harrisondfletcher/accuracy-illusion. The Open Practices Statement identifies the distinction between the project repository and the versioned archived release.")
 m=m.replace("The project repository is https://github.com/harrisondfletcher/accuracy-illusion; the versioned accompanying releases, rather than an unversioned project page, identify the numerical sources of this revision.",

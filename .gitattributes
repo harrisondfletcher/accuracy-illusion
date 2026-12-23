@@ -1,0 +1,20 @@
+# Export only the current release and its two required scientific archives.
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/code_revision4 export-ignore
+/release_v4_1/Figure_Captions_v4_1.md export-ignore
+/release_v4_1/README.md export-ignore
+/release_v4_1/RELEASE_MANIFEST.json export-ignore
+/release_v4_1/REVISION_REPORT_v4_1.md export-ignore
+/release_v4_1/Response_to_Reviewers_v4_1_REVISED.docx export-ignore
+/release_v4_1/Response_to_Reviewers_v4_1_REVISED.md export-ignore
+/release_v4_1/Supplementary_Tables_S0_S8_v4_1_REVISED.docx export-ignore
+/release_v4_1/Supplementary_Tables_S0_S8_v4_1_REVISED.md export-ignore
+/release_v4_1/Supplementary_Tables_v4_1_SOURCE_LINES.txt export-ignore
+/release_v4_1/The_Accuracy_Illusion_v4_1_REVISED.docx export-ignore
+/release_v4_1/The_Accuracy_Illusion_v4_1_REVISED.md export-ignore
+/release_v4_1/The_Accuracy_Illusion_v4_1_SOURCE_LINES.txt export-ignore
+/release_v4_1/evidence export-ignore
+/release_v4_1/figures export-ignore
+/release_v4_1/scripts export-ignore
+/release_v4_1/source_inputs export-ignore

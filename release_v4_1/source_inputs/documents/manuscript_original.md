@@ -2,7 +2,7 @@
 
 **Harrison D. Fletcher**
 Independent Researcher, Santa Rosa, California
-Corresponding author: harrisondfletcher@gmail.com
+Corresponding author: Harrison D. Fletcher
 
 Revised manuscript for *Behavior Research Methods*. Version 4, September 2026.
 

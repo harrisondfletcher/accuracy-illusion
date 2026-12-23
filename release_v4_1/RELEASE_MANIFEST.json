@@ -46,18 +46,18 @@
     },
     {
       "path": "The_Accuracy_Illusion_v4_1_REVISED.docx",
-      "bytes": 64301,
-      "sha256": "eab45b2ebfb7e64993f98989732b63bb845871196fa292c1e4eba20034109e3d"
+      "bytes": 64222,
+      "sha256": "3d4177c37a2d376edf1d55f3fc9d5e378b6d6b684bbfddb0786cfd4ff413e3c5"
     },
     {
       "path": "The_Accuracy_Illusion_v4_1_REVISED.md",
-      "bytes": 76361,
-      "sha256": "dade2ba1bfa9a8679132b2f07744755543d9d58ea4bc7ac8de7cb12f5a48f2aa"
+      "bytes": 76251,
+      "sha256": "103b69c53518ef173623f8452b96de8457fa652418b2ba57fb10b7dbc7498836"
     },
     {
       "path": "The_Accuracy_Illusion_v4_1_SOURCE_LINES.txt",
-      "bytes": 80806,
-      "sha256": "55d352b6e2e43c79ef71457672f185569a65df2202ed0dcf7344cc6abbdbaa66"
+      "bytes": 80696,
+      "sha256": "ca896f59e12228f407547eeead94465a72fdd81c423e1649756328ea9fe8766f"
     },
     {
       "path": "evidence/BCI_EXTENDED_TABLES.csv",
@@ -121,8 +121,8 @@
     },
     {
       "path": "evidence/manuscript_v4_to_v4_1.diff",
-      "bytes": 71486,
-      "sha256": "a4b51446ff20081d7423518ff89fb8f7b26bcab4a75b11d828b2ee5362002a37"
+      "bytes": 71479,
+      "sha256": "f0255c25cd7d90049b9b2bc017912fc3baf28969577fae8da472d923dc8ed286"
     },
     {
       "path": "evidence/response_v4_to_v4_1.diff",
@@ -211,8 +211,8 @@
     },
     {
       "path": "scripts/build_text.py",
-      "bytes": 44603,
-      "sha256": "d15e7cb13cb83173160e2a38266bf69c6ed9569d3efa614cfc0394a6f19df4aa"
+      "bytes": 44472,
+      "sha256": "d2b6b757e9b3c0e3ec674534bc552856bb76ec7eefcc76ff9c1e9e2d2e78aeca"
     },
     {
       "path": "scripts/build_word_documents.py",
@@ -546,8 +546,8 @@
     },
     {
       "path": "source_inputs/documents/manuscript_original.md",
-      "bytes": 71288,
-      "sha256": "5c4f5d28eedc4d5cf6d270ae6bb1bb62f884d3807b7ef4aed54506dbaf5b56cc"
+      "bytes": 71281,
+      "sha256": "c64fc1cce0a8c6dd48beb590cf626052891c61cb15658c3fa76fb1636e734f97"
     },
     {
       "path": "source_inputs/documents/response_original.md",

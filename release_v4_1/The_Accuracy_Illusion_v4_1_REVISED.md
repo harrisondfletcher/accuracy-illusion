@@ -4,7 +4,7 @@
 
 Independent Researcher, Santa Rosa, California
 
-Correspondence: Harrison D. Fletcher, 2233 Gainsborough Ave, Santa Rosa, CA, USA. Telephone: +1 (972) 567-4006. Email: harrisondfletcher@gmail.com
+Correspondence: Harrison D. Fletcher
 
 Revised manuscript for *Behavior Research Methods*. Version 4.1, September 2026.
 
