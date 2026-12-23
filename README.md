@@ -3,9 +3,33 @@
 **Harrison D. Fletcher**
 Revision 5.2 for *Behavior Research Methods*, December 2026.
 
+## R1 numbering guide
+
+The renumbered R1 manuscript and reviewer response use the left column. The December 22 manuscript copies, v5.2 replication files and instructions below use the right column. Panel letters stay the same in the supplement.
+
+| R1 | Archived v5.2 | Content |
+|---|---|---|
+| Table 1 | Table 0 | Design requirements |
+| Table 2 | Table 1a | Correlations |
+| Table 3 | Previously unnumbered | Agent beta confusion matrix |
+| Table 4 | Table 1 | Agent profiles |
+| Tables 5–9 | Tables 2a–2e | Power, in order |
+| Tables 10–11 | Tables 3a–3b | Primary BCI results and threshold sensitivity |
+| Table 12 | Table 4 | Comparison of approaches |
+| Tables S1–S7 | Tables S0–S6 | Agent specifications through correlations, in order |
+| Table S8 | Table S7 | Power and intervals |
+| Table S9 | Table S8 | BCI results. S9e uses `S8e_pooled.csv` |
+| Table S10 | Table S9 | Coupling analysis from `s9_grouped.py` and `S9.csv` |
+| Figure S1 | Figure S8 | FBCSP-style matrices |
+| Figures 1–5 | Figures 1–5 | Main figures |
+
+Supplement S3 contains Tables S1–S10 and Figure S1. Code S1, Data S2, Protocol S4 and participant IDs retain their original labels. For the archived tag, see the [numbering guide on main](https://github.com/harrisondfletcher/accuracy-illusion#r1-numbering-guide).
+
+## Archived v5.2 materials
+
 [Supplementary Tables S0 to S9](release_v5_2/documents/Supplementary_Tables_S0_S9_v5.2.docx) | [Clean manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_CLEAN.docx) | [Marked manuscript](release_v5_2/documents/The_Accuracy_Illusion_v5.2_MARKED.docx)
 
-The [current manuscripts and supplementary tables](release_v5_2/documents/) are on the main branch. The manuscripts include the December 22 citation and data availability corrections. Public copies omit personal contact details. The [v5.2 tag](https://github.com/harrisondfletcher/accuracy-illusion/tree/v5.2) preserves the original replication package.
+The [December 22 manuscripts and supplementary tables](release_v5_2/documents/) are on the main branch. The manuscripts include the December 22 citation and data availability corrections. Public copies omit personal contact details. The [v5.2 tag](https://github.com/harrisondfletcher/accuracy-illusion/tree/v5.2) preserves the original replication package.
 
 The [v5.2 replication package](release_v5_2/) includes the pooled BCI comparison in Table S8e and grouped cross-validation and paired bootstrap analyses in Table S9. Download the full repository and follow the [verification instructions](release_v5_2/README.md).
 
