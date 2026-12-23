@@ -1,34 +1,12 @@
-# The Accuracy Illusion | Reproduction materials, version 5.2
+# Replication package · v5.2.1
 
-## R1 numbering guide
+[Clean manuscript](documents/Accuracy_Illusion_R1_CLEAN.docx) · [Marked manuscript](documents/Accuracy_Illusion_R1_MARKED.docx) · [Supplement S3](documents/Supplement_S3_Tables_S1-S10_Figure_S1.docx)
 
-The renumbered R1 manuscript and reviewer response use the left column. The December 22 manuscript copies, v5.2 replication files and instructions below use the right column. Panel letters stay the same in the supplement.
-
-| R1 | Archived v5.2 | Content |
-|---|---|---|
-| Table 1 | Table 0 | Design requirements |
-| Table 2 | Table 1a | Correlations |
-| Table 3 | Previously unnumbered | Agent beta confusion matrix |
-| Table 4 | Table 1 | Agent profiles |
-| Tables 5–9 | Tables 2a–2e | Power, in order |
-| Tables 10–11 | Tables 3a–3b | Primary BCI results and threshold sensitivity |
-| Table 12 | Table 4 | Comparison of approaches |
-| Tables S1–S7 | Tables S0–S6 | Agent specifications through correlations, in order |
-| Table S8 | Table S7 | Power and intervals |
-| Table S9 | Table S8 | BCI results. S9e uses `S8e_pooled.csv` |
-| Table S10 | Table S9 | Coupling analysis from `s9_grouped.py` and `S9.csv` |
-| Figure S1 | Figure S8 | FBCSP-style matrices |
-| Figures 1–5 | Figures 1–5 | Main figures |
-
-Supplement S3 contains Tables S1–S10 and Figure S1. Code S1, Data S2, Protocol S4 and participant IDs retain their original labels. For the archived tag, see the [numbering guide on main](https://github.com/harrisondfletcher/accuracy-illusion#r1-numbering-guide).
-
-## Archived v5.2 materials
-
-This package accompanies BR-Org-26-240. The main BCI estimates come from the completed September 2026 run. Version 5.2 adds a descriptive pooling check to Table S8e and updates the sensitivity analysis in Table S9. The archived Version 4.1 DOI is https://doi.org/10.5281/zenodo.22681002. That DOI identifies the earlier release only.
+The manuscript uses Tables 1–12 and Figures 1–5. Supplement S3 contains Tables S1–S10 and Figure S1. Scripts and result filenames retain the original identifiers. In verifier messages, S8e corresponds to Table S9e and S9 corresponds to Table S10.
 
 ## Verify the release
 
-Download the full repository at tag `v5.2` and enter `release_v5_2/`. The verifier reads the two original scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the v5.2 checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
+Download the full repository at tag `v5.2.1` and enter `release_v5_2/`. The verifier reads the two original scientific archives from `../release_v4_1/scientific_archives/` and verifies both against the v5.2 checksums. This GitHub edition standardizes punctuation in six historical source and protocol copies. Original files remain in the archived packages. Run these commands from the directory containing this README with Python 3.12. The tested environment used Python 3.12.13 and the package versions in requirements-simulation.txt. Use a fresh virtual environment. The first command requires only the standard library.
 
 ```sh
 python3 verify.py --hashes-only
@@ -38,17 +16,17 @@ python -m pip install -r requirements-simulation.txt
 python verify.py --full
 ```
 
-The full check replays the 2,000 core simulation runs, verifies the BCI results from their frozen records, recalculates pooled vocabulary, regenerates the 8,000 simulated agents from seeds, then refits the Table S9 models for all bootstrap samples. It uses a temporary directory and leaves the released results intact. For a shorter check, run `python verify.py` to skip agent generation and bootstrap refitting. The raw EEG and an internet connection are unnecessary after the environment has been installed. Small numerical differences across platforms are possible.
+The full check replays the 2,000 core simulation runs, verifies the BCI results from their frozen records, recalculates pooled vocabulary, regenerates the 8,000 simulated agents from seeds, then refits the Table S10 models for all bootstrap samples. It uses a temporary directory and leaves the released results intact. For a shorter check, run `python verify.py` to skip agent generation and bootstrap refitting. The raw EEG and an internet connection are unnecessary after the environment has been installed. Small numerical differences across platforms are possible.
 
 ## Locate the evidence
 
-- **Tables 1 and S0 to S7.** The original simulation code, power program, inputs and outputs are in `../release_v4_1/scientific_archives/Accuracy_Illusion_Revision_v4_Package.zip`. Extract it separately to run `python reproduce_all.py` from the extracted code folder. Its historical README predates BCI execution. The original power study and 480-cell grid are preserved. The verification command above replays the core profiles only. `scripts/recover_reporting.py` reconstructs S1b and S1c and the BCI reporting checks. See `evidence/` for the comparisons and run-level records.
-- **Tables 3 and S8.** The complete executed archive is `../release_v4_1/scientific_archives/bci_20260909T031855Z.zip`. The extracted records under `source_inputs/bci/` include all 36 clean and all-scheduled prediction files, the 5,184-row training and evaluation ledger, results, source inventory, design freeze, and executed code. The validation program checks saved outputs. It does not train new decoders. For a separate raw refit use the archived `release_staging/docs/BCI_RUNBOOK.md`, executed code and environment lock, and the 18 official MAT files from https://bnci-horizon-2020.eu/database/data-sets/001-2014/. EEG recordings are not redistributed.
-- **Table S8e.** Run `python pooled_sensitivity.py source_inputs/bci/predictions`. The output matches `results/S8e_pooled.csv`. Each decoder uses the same 2,368 retained evaluation trials. The pooled rows count classes and the individual rows count subjects. Pooling provides a descriptive comparison only.
-- **Table S9.** Use `python s9_grouped.py` for an independent rerun under `rerun/`. The reported results are `results/S9.csv` and `results/S9_draws.npy`. The file `results/coupling_sweep_agents.json` contains the two administrations generated by `export_agents.py` using the parameter and seed definitions in `coupling_sweep.py`. The earlier `coupling_sweep.json` is a reference for point estimates and the seed replay. Its bootstrap intervals are superseded by S9.csv. Use the grouped script for current intervals.
+- **Tables 4–9 and S1–S8.** The original simulation code, power program, inputs and outputs are in `../release_v4_1/scientific_archives/Accuracy_Illusion_Revision_v4_Package.zip`. Extract it separately to run `python reproduce_all.py` from the extracted code folder. Its historical README predates BCI execution. The original power study and 480-cell grid are preserved. The verification command above replays the core profiles only. `scripts/recover_reporting.py` reconstructs S2b and S2c and the BCI reporting checks. See `evidence/` for the comparisons and run-level records.
+- **Tables 10–11 and S9.** The complete executed archive is `../release_v4_1/scientific_archives/bci_20260909T031855Z.zip`. The extracted records under `source_inputs/bci/` include all 36 clean and all-scheduled prediction files, the 5,184-row training and evaluation ledger, results, source inventory, design freeze, and executed code. The validation program checks saved outputs. It does not train new decoders. For a separate raw refit use the archived `release_staging/docs/BCI_RUNBOOK.md`, executed code and environment lock, and the 18 official MAT files from https://bnci-horizon-2020.eu/database/data-sets/001-2014/. EEG recordings are not redistributed.
+- **Table S9e.** Run `python pooled_sensitivity.py source_inputs/bci/predictions`. The output matches `results/S8e_pooled.csv`. Each decoder uses the same 2,368 retained evaluation trials. The pooled rows count classes and the individual rows count subjects. Pooling provides a descriptive comparison only.
+- **Table S10.** Use `python s9_grouped.py` for an independent rerun under `rerun/`. The reported results are `results/S9.csv` and `results/S9_draws.npy`. The file `results/coupling_sweep_agents.json` contains the two administrations generated by `export_agents.py` using the parameter and seed definitions in `coupling_sweep.py`. The earlier `coupling_sweep.json` is a reference for point estimates and the seed replay. Its bootstrap intervals are superseded by S9.csv. Use the grouped script for current intervals.
 - **Data S2 and Protocol S4.** See `source_inputs/simulation/data/` and `source_inputs/simulation/protocol/`. Original figure PDFs, including S8, are in `figures/`. The statistical revisions do not change the plotted quantities.
 
-## Table S9 calculation
+## Table S10 calculation
 
 Each level has 2,000 distinct agents with paired records A and B. For each target, two models predict A from the four other A scores. The original tenfold splits are retained for point estimates. Within each training fold the linear model uses the raw predictors, equivalent here to standardized ordinary least squares with an intercept. The ridge model uses standardized inputs, cubic splines with five uniform knots and pairwise interactions. The ridge penalty is chosen from 13 log-spaced values between 0.001 and 1,000 using leave-one-agent-out error on the training features. The larger out-of-fold R² is retained. Cross R² scores those same predictions against B. No B targets enter training or model choice.
 
